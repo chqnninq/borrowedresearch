@@ -45,6 +45,8 @@ export default function Home() {
         </blockquote>
       </div>
 
+      <p className="big-title">Borrowed Research</p>
+
       <div className="sections">
         {sections.map((section, i) => (
           <section key={i} className={`section ${section.wide ? 'section--wide' : ''}`}>
