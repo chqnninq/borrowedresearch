@@ -30,14 +30,13 @@ export default function Home() {
       </div>
 
       <div className="hero">
-        <div className="hero__name">
-          <h1 className="title">{site.name}</h1>
-          {word && (
+        {word && (
+          <div className="hero__name">
             <span key={word} className="rotating-word">
               {word}
             </span>
-          )}
-        </div>
+          </div>
+        )}
 
         <blockquote className="quote">
           <p>{quote.text}</p>
@@ -45,7 +44,7 @@ export default function Home() {
         </blockquote>
       </div>
 
-      <p className="big-title">Borrowed Research</p>
+      <h1 className="big-title">{site.name}</h1>
 
       <div className="sections">
         {sections.map((section, i) => (
